@@ -1,3 +1,7 @@
+
+import 'package:hive_ce/hive.dart';
+
+part 'Source.g.dart';
 /// id : "abc-news"
 /// name : "ABC News"
 /// description : "Your trusted source for breaking news, analysis, exclusive interviews, headlines, and videos at ABCNews.com."
@@ -6,24 +10,31 @@
 /// language : "en"
 /// country : "us"
 
+@HiveType(typeId: 1,adapterName: "SourceAdapter")
 class Source {
-
+  @HiveField(0)
   String? id;
+  @HiveField(1)
   String? name;
+  @HiveField(2)
   String? description;
+  @HiveField(3)
   String? url;
+  @HiveField(4)
   String? category;
+  @HiveField(5)
   String? language;
+  @HiveField(6)
   String? country;
 
   Source({
-      this.id, 
-      this.name, 
-      this.description, 
-      this.url, 
-      this.category, 
-      this.language, 
-      this.country,});
+    this.id,
+    this.name,
+    this.description,
+    this.url,
+    this.category,
+    this.language,
+    this.country,});
 
   Source.fromJson(dynamic json) {
     id = json['id'];

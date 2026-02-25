@@ -5,6 +5,7 @@ import 'package:news_app/core/resources/ColorsManager.dart';
 abstract final class AppTheme {
   static ThemeData lightTheme = ThemeData(
     appBarTheme: AppBarTheme(
+      toolbarHeight: 90,
       centerTitle: true,
       backgroundColor: Colors.transparent,
       titleTextStyle: TextStyle(
@@ -72,11 +73,17 @@ abstract final class AppTheme {
         fontSize: 12,
         color: ColorsManager.gray,
       ),
+      displaySmall: TextStyle(
+        fontSize: 14,
+        fontWeight: FontWeight.w500,
+        color: ColorsManager.white,
+      ),
     ),
   );
 
   static ThemeData darkTheme = ThemeData(
     appBarTheme: AppBarTheme(
+      toolbarHeight: 90,
       backgroundColor: Colors.transparent,
       centerTitle: true,
       titleTextStyle: TextStyle(
@@ -143,6 +150,11 @@ abstract final class AppTheme {
         fontWeight: FontWeight.w500,
         fontSize: 12,
         color: ColorsManager.gray,
+      ),
+      displaySmall: TextStyle(
+        fontSize: 14,
+        fontWeight: FontWeight.w500,
+        color: ColorsManager.black,
       ),
     ),
   );

@@ -27,7 +27,7 @@ class HomeDrawer extends StatelessWidget {
               color: Theme.of(context).colorScheme.onPrimaryContainer,
             ),
             child: Text(
-              StringsManager.appTitle,
+              StringsManager.appTitle.tr(),
               style: Theme.of(context).textTheme.headlineMedium,
             ),
           ),
@@ -51,7 +51,7 @@ class HomeDrawer extends StatelessWidget {
                 SizedBox(height: 24.h),
                 SettingsRow(
                   icon: AssetsManager.themeIcon,
-                  title: StringsManager.theme,
+                  title: StringsManager.theme.tr(),
                 ),
                 SizedBox(height: 8.h),
                 ThemeDropDownMenu(),
@@ -60,7 +60,7 @@ class HomeDrawer extends StatelessWidget {
                 SizedBox(height: 24.h),
                 SettingsRow(
                   icon: AssetsManager.langIcon,
-                  title: StringsManager.language,
+                  title: StringsManager.language.tr(),
                 ),
                 SizedBox(height: 8.h),
                 LangDropDownMenu(),

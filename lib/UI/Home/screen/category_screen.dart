@@ -1,8 +1,10 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:news_app/UI/Home/widgets/Category_item.dart';
 import 'package:news_app/core/provider/category_provider.dart';
 import 'package:news_app/core/resources/AppConstance.dart';
+import 'package:news_app/core/resources/StringsManager.dart';
 import 'package:provider/provider.dart';
 
 class CategoryScreen extends StatefulWidget {
@@ -21,7 +23,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            "Good Morning\nHere is Some News For You",
+            StringsManager.categoryTitle.tr(),
             style: Theme.of(context).textTheme.displayMedium,
           ),
           SizedBox(height: 16),

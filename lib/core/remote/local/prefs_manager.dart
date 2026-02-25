@@ -16,7 +16,6 @@ class PrefsManager {
       preferences.setString("Theme", "light");
     }
   }
-
   static ThemeMode getThemeMode(){
     if(preferences.getString("Theme") == "dark"){
       return ThemeMode.dark;
@@ -26,4 +25,19 @@ class PrefsManager {
       return ThemeMode.light;
   }
 
+  static void saveLang(Locale local){
+    if(local.languageCode == "ar"){
+      preferences.setString("lang", "ar");
+    }else{
+      preferences.setString("lang", "en");
+    }
+  }
+  static Locale getLang(){
+    if(preferences.getString("lang") == 'en'){
+      return Locale("en");
+    }else if(preferences.getString("lang" ) == 'ar'){
+      return Locale("ar");
+    }
+    return Locale("en");
+  }
 }

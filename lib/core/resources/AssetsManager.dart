@@ -10,6 +10,8 @@ abstract final class AssetsManager {
   static const String langIcon = "assets/Icons/language_icon.svg";
   static const String themeIcon = "assets/Icons/theme_icon.svg";
   static const String arrowRight = "assets/Icons/arow_right.svg";
+  static const String search = "assets/Icons/Search.svg";
+  static const String close = "assets/Icons/close.svg";
 
 
 
